@@ -2,7 +2,7 @@
 
 <h3 align="center">Which 02:30 did the user mean?</h3>
 
-<p align="center"><strong><a href="https://xrs0.github.io/wallpick/">Try in browser</a></strong> &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp; · &nbsp; <a href="examples/agenda/main.go">Go example</a> &nbsp; · &nbsp; <a href="https://pkg.go.dev/github.com/XRS0/wallpick">Go reference</a> &nbsp; · &nbsp; <a href="https://github.com/XRS0/wallpick/releases/tag/v0.2.0">v0.2.0</a></p>
+<p align="center"><strong><a href="https://xrs0.github.io/wallpick/">Try in browser</a></strong> &nbsp; · &nbsp; <a href="https://github.com/XRS0/wallpick/releases/download/v0.2.0/wallpick.html">Offline HTML</a> &nbsp; · &nbsp; <a href="#install">Install</a> &nbsp; · &nbsp; <a href="examples/agenda/main.go">Go example</a> &nbsp; · &nbsp; <a href="https://pkg.go.dev/github.com/XRS0/wallpick">Go reference</a> &nbsp; · &nbsp; <a href="https://github.com/XRS0/wallpick/releases/tag/v0.2.0">v0.2.0</a></p>
 
 Map a local date and clock reading to every matching UTC instant. A scheduler can ask for clarification, skip a gap or choose a specific occurrence.
 
