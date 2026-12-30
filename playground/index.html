@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c1c1c">
+  <meta name="description" content="Find every UTC instant behind a clock reading, including half-hour transitions.">
+  <title>wallpick · Resolve a local time</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="wasm_exec.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 1-9 9 9 9 0 0 1 9-9 M12 7v5l4 2"/></svg></div>wallpick<span class="sub">Go playground</span></div>
+  <a href="https://github.com/XRS0/wallpick" target="_blank" rel="noreferrer">GitHub <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6 M6 6h12v12"/></svg></a>
+</header>
+<main>
+<div class="title">
+  <div><h1>Resolve a local time</h1><p>Find every UTC instant behind a clock reading, including half-hour transitions.</p></div>
+  <button id="reset"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11a9 9 0 1 1 2.4 7 M3 4v7h7"/></svg>Reset</button>
+</div>
+<div class="grid">
+<section id="controls" class="glass">
+  <div class="top"><h2>Local time</h2><span class="meta">24-hour clock</span></div>
+  <div class="stack">
+    <div class="segment" id="cases" role="group" aria-label="Clock changes"></div>
+    <label>IANA time zone<input id="zone" list="zones" placeholder="Europe/Berlin" maxlength="100" autocomplete="off"></label>
+    <datalist id="zones"></datalist>
+    <div class="cols">
+      <label>Local date<input type="date" id="date" min="1900-01-01" max="2100-12-31"></label>
+      <label>Time<input id="time" type="time" step="60"></label>
+    </div>
+    <p class="note">Try a clock change, then select a nearby day to see how many UTC instants map to that local time.</p>
+  </div>
+</section>
+<section class="glass result">
+  <div class="top"><h2>UTC matches</h2><button id="copy">Copy JSON</button></div>
+  <p id="problem" role="alert" class="error" hidden></p>
+  <p id="caption" role="status">Loading the Go library…</p>
+  <div id="output" class="output"></div>
+</section>
+</div>
+</main>
+<footer><span>wallpick.Candidates + Daily · Go / WebAssembly · Embedded time zone data</span><a href="https://github.com/XRS0/wallpick/releases/latest">Latest release</a></footer>
+</body>
+</html>
