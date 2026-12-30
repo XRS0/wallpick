@@ -100,7 +100,7 @@ function update(){
   for(const d of data.days){
     const button=node('button')
     button.setAttribute('aria-pressed',String(d.date===day))
-    button.setAttribute('aria-label',d.date+' · '+d.count+' occurrences')
+    button.setAttribute('aria-label',d.date+' · '+d.count+(d.count===1?' occurrence':' occurrences'))
     button.append(node('span',new Date(d.date+'T12:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'short'})),node('strong',d.count))
     button.onclick=()=>{
       selectCase(-1)
